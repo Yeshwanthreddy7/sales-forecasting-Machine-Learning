@@ -116,7 +116,7 @@ This project applies **supervised machine learning (regression)** to forecast sa
 
 ## Done by
 
-**Guru Sai Prasad Reddy**
+**Yeshwanth Kumar Reddy**
 
 ---
 
